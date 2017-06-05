@@ -1,0 +1,5 @@
+- editor integration issues (also gdb, etc.) 
+- level of granularity (i.e. - spending time fixing a bug, or length of time spent modifying one section of the code)
+- bootstrapping is always the issue (getting people to spend time integrating it with their tools)
+-  could be a great recruiting tool for companies to have very "accurate" insights into how developers are spending their day and the practices that they use
+-    
